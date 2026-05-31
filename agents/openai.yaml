@@ -1,0 +1,7 @@
+interface:
+  display_name: "四爷书评skill"
+  short_description: "三遍审校中文书评与文章，压低 AI 味"
+  default_prompt: "Use $siye-book-review-skill to revise this book review or article with three-pass editing and lower AI flavor."
+
+policy:
+  allow_implicit_invocation: true
